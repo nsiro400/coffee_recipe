@@ -50,4 +50,3 @@ data: 'Total: 225.0 ml | Bloom: 45.0 ml | 2nd: 90.0 ml | 3rd: 90.0 ml'
 
 - このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
 - © 2026 Shiro Nagashima
-EOF
