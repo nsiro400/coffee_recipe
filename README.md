@@ -1,4 +1,3 @@
-cat << 'EOF' > ~/ros2_ws/src/coffee_recipe/README.md
 # coffee_recipe
 
 ![test](https://github.com/nsiro400/coffee_recipe/actions/workflows/test.yml/badge.svg)
